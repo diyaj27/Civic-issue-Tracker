@@ -23,7 +23,6 @@ cd frontend
 npm install
 npm run dev                  # http://localhost:5173
 ```
-Default admin account: `admin@civic.com` / `admin123` (change it before deploying). Citizens register from the UI.
 
 ## Structure
 - `backend/src/main/java/com/civic`: controller, entities, repositories, JWT and security configuration
