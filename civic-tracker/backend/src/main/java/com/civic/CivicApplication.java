@@ -19,9 +19,9 @@ public class CivicApplication implements WebMvcConfigurer {
     // creates the default admin account on first start
     @Bean CommandLineRunner seed(UserRepo repo, PasswordEncoder enc) {
         return x -> {
-            if (repo.findByEmail("admin@civic.com").isEmpty()) {
-                AppUser u = new AppUser(); u.name = "Administrator"; u.email = "admin@civic.com";
-                u.password = enc.encode("admin123"); u.role = "ADMIN"; repo.save(u);
+            if (repo.findByEmail("admin@gmail.com").isEmpty()) {
+                AppUser u = new AppUser(); u.name = "Administrator"; u.email = "admin@gmail.com";
+                u.password = enc.encode("diya123"); u.role = "ADMIN"; repo.save(u);
             }
         };
     }
